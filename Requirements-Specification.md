@@ -1,5 +1,5 @@
 Functional Requirements(FR)
-- FR01 : The system shall allow users to create an account and log in 
+- FR01 : The system shall allow users to create an account and log in (user must register before placing order)
 - FR02 : The system shall display a list of restaurants 
 - FR03 : The system shall allow users to view menus 
 - FR04 : The system shall allow users to add menus to the cart  
