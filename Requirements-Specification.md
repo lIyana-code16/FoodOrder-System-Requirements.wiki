@@ -14,4 +14,3 @@ Non-Functional Requirements(NFR)
 - NFR04 : The system shall ensure secure payment processing
 - NFR05 : The system interface shall be mobile-friendly
 
-[System Overview]
